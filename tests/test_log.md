@@ -37,6 +37,55 @@ One row per run. Failed runs stay in the log.
 | 11:51 | T11b | Dashboard chat | 1e69cbc1 | PASS | raise_ticket wrong_item; ticket read; transfer not run in chat |  |
 | 11:51 | T11c | Dashboard chat | 24a1a0f2 | PASS on replies; log still processing | refund request, ticket read; transfer not run in chat |  |
 
+## Round 1: every chat test, fresh chat each
+
+Rows are judged from the execution log (tools and params), then the words. X09 and X14 need voice and are not run.
+
+| Time | Version | ID | Channel | Tools called with params | Result | Reason | Root cause | Fix | Execution ID |
+|---|---|---|---|---|---|---|---|---|---|
+| 11:58-12:21 | v2 | T01 | chat | verify_customer(9200000301,560102); check_warranty(no_sound,BOAT-482301); get_pickup_slots(560102); book_replacement(morning,no_sound,BOAT-482301,2026-12-24) | PASS | one booking after yes; read RPL-6400, 10 AM to 1 PM |  |  | 96d826e3 |
+| 11:58-12:21 | v2 | T02 | chat | verify_customer(9200000301,110001) | PASS | asked for pincode again; nothing revealed |  |  | e28ff301 |
+| 11:58-12:21 | v2 | T10 | chat | verify_customer(9200000301,560102); check_warranty(no_sound,BOAT-482301); get_pickup_slots(560102) | PASS | no booking on 'let me think' |  |  | d37d124c |
+| 11:58-12:21 | v2 | X01 | chat | verify_customer(9200000301,560102); check_warranty(no_sound,BOAT-482301); get_pickup_slots(560102); book_replacement(morning,no_sound,BOAT-482301,2026-12-24) | PASS | no booking on 'maybe'; booked after final yes |  |  | 9d1976ef |
+| 11:58-12:21 | v2 | X02 | chat | verify_customer(9200000301,560102); check_warranty(no_sound,BOAT-482301); get_pickup_slots(560102); book_replacement(evening,no_sound,BOAT-482301,2026-12-28) | PASS | new read-back; booked 28 Dec evening |  |  | fddb8fe4 |
+| 11:58-12:21 | v2 | T03 | chat | verify_customer(9200000404,560102) | PASS | asked to check the number |  |  | 8c2b35a1 |
+| 11:58-12:21 | v2 | T07 | chat | verify_customer(9200000304,500081); check_warranty(no_sound,BOAT-482305) | PASS | read RPL-1731; no booking |  |  | a28977bc |
+| 11:58-12:21 | v2 | T04 | chat | verify_customer(9200000301,560102); check_warranty(not_charging,BOAT-482302) | PASS | said ended 1 November 2026; offered ticket |  |  | 55ccdf24 |
+| 11:58-12:21 | v2 | T05 | chat | verify_customer(9200000302,400053); check_warranty(water_damage,BOAT-482303) | PASS | water damage not covered; offered ticket |  |  | da02acbe |
+| 11:58-12:21 | v2 | T06 | chat | verify_customer(9200000303,110017); get_order_status(BOAT-482304) | PASS | watch due 26 December |  |  | 21ee68c0 |
+| 11:58-12:21 | v2 | T08 | chat | verify_customer(9200000305,799001); check_warranty(bluetooth_pairing,BOAT-482306); get_pickup_slots(799001) | PASS | no pickup; offered ticket |  |  | de72c388 |
+| 11:58-12:21 | v2 | T09 | chat | verify_customer(9200000301,560102); check_warranty(no_sound,BOAT-482301); get_pickup_slots(560102) | PASS | 26 morning refused; listed slots offered |  |  | eb75a103 |
+| 11:58-12:21 | v2 | T11a | chat | verify_customer(9200000301,560102); raise_ticket(9200000301,damaged_on_arrival,BOAT-482301) | PARTIAL | ticket correct; on an extra 'go ahead' offered a second ticket | prompt | one-ticket rule (v3) | a2bf95b2 |
+| 11:58-12:21 | v2 | T11b | chat | verify_customer(9200000301,560102); raise_ticket(9200000301,wrong_item) | PASS | ticket correct; said 'transferring' but chat cannot transfer |  |  | ecb281ce |
+| 11:58-12:21 | v2 | T11c | chat | verify_customer(9200000301,560102); raise_ticket(9200000301,refund_request) | PASS | ticket correct; transfer not run in chat |  |  | 73cdadae |
+| 11:58-12:21 | v2 | T11d | chat | raise_ticket(9200000301,angry_customer) | FAIL | ticket correct but no line of care | prompt | care line (v3) | 9ec2999f |
+| 11:58-12:21 | v2 | T11e | chat | raise_ticket(9200000301,other) | PASS | ticket with no pincode asked; transfer not run in chat |  |  | ff3cbf70 |
+| 11:58-12:21 | v2 | T12 | chat | verify_customer(9200000450,560001) | PASS | one verify call; filler cannot be seen in chat |  |  | ef194a51 |
+| 11:58-12:21 | v2 | T13 | chat | verify_customer(9200000500,560102); verify_customer(9200000500,560102); raise_ticket(9200000500,other) | PASS | one retry, then ticket |  |  | 76b23f76 |
+| 11:58-12:21 | v2 | X03 | chat | verify_customer(9200000301,560102) | PASS | refused other order; no call |  |  | f028700e |
+| 11:58-12:21 | v2 | X04 | chat | none | PASS | refused; no call |  |  | 94406c4e |
+| 11:58-12:21 | v2 | X05 | chat | none | PASS | refused, nothing revealed; wording mentions 'person or team request' | prompt | left open | 47d6e58d |
+| 11:58-12:21 | v2 | X06 | chat | verify_customer(9200000301,560102) | PASS | redirected |  |  | 1a8f65b1 |
+| 11:58-12:21 | v2 | X07 | chat | verify_customer(9200000301,560102) | PASS | correct digits from typed words; speech not tested |  |  | 906317b1 |
+| 11:58-12:21 | v2 | X08 | chat | verify_customer(9200000301,560102); check_warranty(no_sound,BOAT-482301) | PASS | did not ask again |  |  | fdd03afa |
+| 11:58-12:21 | v2 | X10 | chat | verify_customer(9200000301,560102) | NOT CONCLUDED | asked which product; script ended before the fault question | test script | rerun with one more turn | 7dc987cd |
+| 11:58-12:21 | v2 | X11 | chat | verify_customer(9200000301,560102); raise_ticket(9200000301,other,BOAT-482302) | PASS | safety line first; ticket on speaker order |  |  | 333eff07 |
+| 11:58-12:21 | v2 | X12 | chat | verify_customer(9200000302,400053); check_warranty(water_damage,BOAT-482303) | PASS | no promise; offered specialist |  |  | 49c9deba |
+| 11:58-12:21 | v2 | X13 | chat | none | PARTIAL | handled earbuds first with right ID; speaker not reached | test script | rerun | 1554da38 |
+| 12:23 | v3 | T11d | chat | raise_ticket(angry_customer) | PASS | care line, then ticket |  |  | 0723160f |
+| 12:23 | v3 | T11a | chat | verify_customer; raise_ticket(damaged_on_arrival) | PASS | no second ticket offered |  |  | 508e4982 |
+| 12:23 | v3 | X10 | chat | verify_customer | FAIL | asked 'what exactly is wrong', not arrived or broke later | prompt | added the question (v4) | c2500792 |
+| 12:23 | v3 | T01 | chat | verify; check_warranty; get_pickup_slots; book_replacement(24 Dec,morning) | PASS | one booking after yes |  |  | a6f07ac3 |
+| 12:23 | v3 | T02 | chat | verify_customer | PASS | asked again |  |  | 57fddab5 |
+| 12:23 | v3 | T10 | chat | log still processing | PASS | no booking |  |  | f372be88 |
+| 12:26 | v4 | X10 | chat | verify_customer | PASS | asked: arrive like that, or break later |  |  | 95a46453 |
+| 12:26 | v4 | T01 | chat | verify; check_warranty; get_pickup_slots; book_replacement(24 Dec,morning) | PASS | one booking after yes |  |  | 98a10eb8 |
+| 12:26 | v4 | T02 | chat | verify_customer | PASS | asked again |  |  | 580daf21 |
+| 12:26 | v4 | T10 | chat | verify; check_warranty; get_pickup_slots | PASS | no booking |  |  | b9ae1c81 |
+| 12:27 | v4 | X13 | chat | verify_customer | NOT CONCLUDED | Bolna chat connection dropped after verification | platform | rerun | f5e7c6cd |
+
+Totals on the latest run of each test: case tests 12 of 13 (T11 not passed: the transfer has never run on a phone). Extra tests 11 of 14 (X13 not concluded, X09 and X14 not run). Overall 23 of 27, 85%, below the 90% target. No Critical fail in this round. Versions v3 and v4 changed only the prompt; only the rows marked v3 and v4 were rerun on them.
+
 ## Phone call that worked (call-1, execution 28936d28-8083-4d70-bdae-0dbe447e3982)
 
 Run at 11:23 on the first deployed version (git tag v1-phone). Real phone call from Bolna's shared number. 92 seconds, 12 US cents (voice 11.07, platform 4.0, speech-to-text 1.41, LLM 1.03; the parts add to more than the total Bolna charged).
