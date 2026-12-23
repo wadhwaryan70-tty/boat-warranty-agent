@@ -54,7 +54,7 @@ print(len(S), "slides,", len(rows) - 1, "tests")
 # call page; the pk_ key is Bolna's public widget key, locked to the Pages domain and rate limited
 KEY = (out / "widget_key.txt").read_text().strip()
 AGENT = "30683208-d9d4-43f5-a71c-13f5b9c1bd62"
-ccss = "body{font:18px/1.5 'Work Sans','Helvetica Neue',Arial,sans-serif;background:#ebe5e3;color:#2b2622;max-width:620px;margin:0 auto;padding:32px 20px}h1{font-weight:300;font-size:40px;line-height:1.05;letter-spacing:-.03em;margin:0 0 16px}p,ol{margin:14px 0}ol{padding-left:1.3em}.call{margin:24px 0;min-height:80px}small{font-size:14px}"
+ccss = "body{font:18px/1.5 'Work Sans','Helvetica Neue',Arial,sans-serif;background:#ebe5e3;color:#2b2622;max-width:620px;margin:0 auto;padding:32px 20px}h1{font-weight:300;font-size:clamp(28px,6.5vw,36px);line-height:1.05;letter-spacing:-.03em;margin:0 0 16px}p,ol{margin:14px 0}ol{padding-left:1.3em}.call{margin:24px 0;min-height:80px}small{font-size:14px}"
 body = """<h1>Talk to Tara about a faulty boAt product</h1>
 <p>Tara is an AI voice agent. She checks your warranty and books a free replacement pickup, or raises a ticket for a person. Student prototype on mock data, not affiliated with boAt.</p>
 <div class='call'><bolna-widget agent-id="%s" public-key="%s" variant="card" heading="Call Tara" subheading="Tap, then allow the microphone"></bolna-widget></div>
@@ -63,4 +63,5 @@ body = """<h1>Talk to Tara about a faulty boAt product</h1>
 <ol><li>9200000301</li><li>560102</li><li>My Airdopes have no sound</li><li>Yes, I want the replacement</li><li>24 December, morning</li><li>Yes, book it</li></ol>
 <p><small>If nothing happens: check the microphone is allowed for this site, then reload. In the browser call, Tara cannot transfer you to a phone; she raises a ticket instead.</small></p>
 <script src="https://cdn.jsdelivr.net/gh/bolna-ai/web-call@v3.2.0/dist/bolna-widget.min.js" async></script>""" % (AGENT, KEY)
+body += "<script>customElements.whenDefined('bolna-widget').then(function f(){var r=document.querySelector('bolna-widget').shadowRoot;if(!r||!r.querySelector('.mic'))return setTimeout(f,100);var s=document.createElement('style');s.textContent='.mic::before{background:#0f7d45!important}';r.appendChild(s)})</script>"
 (out / "call.html").write_text(page("Talk to Tara: boAt warranty prototype", body, ccss))
