@@ -29,6 +29,7 @@ One row per run. Failed runs stay in the log.
 | 11:37 | X11 | Dashboard chat | 060341ff | PASS | warning is the first sentence |  |
 | 11:37 | T11e | Dashboard chat | db1238a4 | FAIL | Asked for a pincode twice | Left open after two tries |
 | 11:37 | T02 | Dashboard chat | 81408038 | PASS | rerun on current prompt |  |
+| 11:39 | T01, X01 | Dashboard chat | 9d3b9030 | PASS on replies; log still processing | 'Maybe' at read-back was not taken as a yes; booked after 'yes, book it' and read RPL-6400 | |
 
 ## Phone call that worked (call-1, execution 28936d28-8083-4d70-bdae-0dbe447e3982)
 
