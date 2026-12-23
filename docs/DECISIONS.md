@@ -14,3 +14,4 @@
 | 11:15 | Prompt change: an API reply with a message is an answer, not a failure | REPLACEMENT_EXISTS and others arrive as 409 with an error field | About 45 more words in every turn |
 | 11:16 | First deploy refused: transfer_call had no parameters field. Added an empty one and it saved | Bolna requires it, though the tool takes no inputs | Nothing |
 | 11:16 | Version 1 deployed. No call or chat tested yet | Bolna documents no chat API; the dashboard chat needs Aryan's login | Behaviour is unproven until the first call |
+| 11:26 | Prompt: no talking before a tool call, no "Great", offer one pickup day, explain tool replies briefly (about 30 more words) | First phone call 28936d28: own filler before 2 of 4 tools, repeated the problem, read all 6 slots | Slightly more delay per turn; a caller must ask to hear other days |

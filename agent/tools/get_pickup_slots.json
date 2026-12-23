@@ -1,6 +1,6 @@
 {
   "name": "get_pickup_slots",
-  "description": "Use this only after check_warranty returned eligible true and the caller wants a replacement. It lists the pickup dates and slots for the caller's pincode. Read the options and let the caller choose. If serviceable is false, offer to raise a ticket instead. Do not call it before the caller says they want the replacement.",
+  "description": "Use this only after check_warranty returned eligible true and the caller wants a replacement. It lists the pickup dates and slots for the caller's pincode. Offer only the first day and its times; give other days only if asked. Let the caller choose. If serviceable is false, offer to raise a ticket instead. Do not call it before the caller says they want the replacement.",
   "pre_call_message": "Let me see when our courier can pick it up.",
   "parameters": {
     "type": "object",

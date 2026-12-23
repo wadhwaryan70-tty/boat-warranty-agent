@@ -53,7 +53,9 @@ def main():
             if item.get("kind") == "function_call":
                 print(" ", item.get("tool_name"), "| status", item.get("status"), item.get("response_status_code"),
                       "|", item.get("tool_latency_ms"), "ms |", redact(str(item.get("text")), env))
-        print("Tool call logs (params):", show((debug.get("execution") or {}).get("tool_call_logs")))
+        for log in debug.get("logs", []):
+            if log.get("component") == "function_call" and log.get("type") == "request":
+                print("  sent:", redact(str(log.get("data")), env))
 
         print("\nLatency per turn (ms):")
         for turn in progression.get("turns", []):
