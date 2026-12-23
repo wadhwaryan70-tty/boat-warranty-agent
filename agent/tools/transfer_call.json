@@ -1,0 +1,14 @@
+{
+  "name": "transfer_call",
+  "description": "Use only after raise_ticket has succeeded and the ticket number has been read out. Never use it before a ticket exists.",
+  "pre_call_message": "I'm connecting you to a specialist now.",
+  "key": "transfer_call",
+  "value": {
+    "method": "POST",
+    "url": null,
+    "param": {
+      "call_sid": "%(call_sid)s",
+      "call_transfer_number": "${TRANSFER_NUMBER}"
+    }
+  }
+}

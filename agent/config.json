@@ -1,0 +1,70 @@
+{
+  "agent_name": "boAt warranty replacement (MESA case study)",
+  "agent_welcome_message": "Hi, this is Tara, boAt's AI assistant. I can help with a faulty product. Could you tell me your registered mobile number?",
+  "webhook_url": null,
+  "tasks": [
+    {
+      "task_type": "conversation",
+      "toolchain": {
+        "execution": "sequential",
+        "pipelines": [
+          [
+            "transcriber",
+            "llm",
+            "synthesizer"
+          ]
+        ]
+      },
+      "tools_config": {
+        "llm_agent": {
+          "agent_type": "simple_llm_agent",
+          "agent_flow_type": "streaming",
+          "llm_config": {
+            "provider": "openai",
+            "model": "gpt-4.1-mini",
+            "temperature": 0.2,
+            "max_tokens": 150
+          }
+        },
+        "transcriber": {
+          "provider": "deepgram",
+          "model": "nova-3",
+          "language": "en",
+          "stream": true,
+          "encoding": "linear16",
+          "sampling_rate": 16000,
+          "endpointing": 500,
+          "keywords": "boAt,Airdopes,Rockerz,Stone,Wave Call,pincode,warranty"
+        },
+        "synthesizer": {
+          "provider": "TO_BE_CHOSEN",
+          "stream": true,
+          "buffer_size": 250,
+          "audio_format": "wav",
+          "provider_config": {
+            "voice": "TO_BE_CHOSEN",
+            "voice_id": "TO_BE_CHOSEN",
+            "model": "TO_BE_CHOSEN",
+            "language": "en"
+          }
+        },
+        "input": {
+          "provider": "plivo",
+          "format": "wav"
+        },
+        "output": {
+          "provider": "plivo",
+          "format": "wav"
+        }
+      },
+      "task_config": {
+        "call_terminate": 600,
+        "hangup_after_silence": 15,
+        "number_of_words_for_interruption": 2,
+        "incremental_delay": 400,
+        "check_if_user_online": true,
+        "trigger_user_online_message_after": 8
+      }
+    }
+  ]
+}
