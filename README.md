@@ -88,6 +88,6 @@ The sandbox answers order lookups with only an order ID. Production fix: a token
 | agent/ | Prompt, settings, seven tool JSON files |
 | scripts/ | API check, deploy, call logs, text check |
 | tests/ | Eval set, test log, voice test card |
-| docs/ | One-pager, components map, sources, decisions, grader Q&A |
+| docs/ | One-pager, [Nine Checks](docs/NINE_CHECKS.md), [The Cut](docs/THE_CUT.md), [Two locks](docs/GUARDRAILS.md), [delay path](docs/latency-path.md), components map, sources, decisions, grader Q&A |
 | one-pager/ | Prompt, tool JSON, test log and one-pager in one folder |
 | site/ | Source of the deck and call page |
