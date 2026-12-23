@@ -1,6 +1,6 @@
 {
   "name": "raise_ticket",
-  "description": "Use this before any transfer to a human, or when you cannot solve the problem: the caller is angry or asks for a person, the product arrived damaged, the wrong item came, they want a refund, the issue is not covered, or there is no pickup at their pincode. Confirm the summary with the caller first. Do not raise a second ticket for the same problem, and never retry it after a system error.",
+  "description": "Use this before any transfer to a human, or when you cannot solve the problem: the caller is angry or asks for a person, the product arrived damaged, the wrong item came, they want a refund, the issue is not covered, or there is no pickup at their pincode. Confirm the summary with the caller first. Do not raise a second ticket for the same problem, and never retry it after a system error. It needs no pincode and no verification: for a caller who asks for a person or is angry, call it with just their phone number.",
   "pre_call_message": "Let me raise this with a specialist.",
   "parameters": {
     "type": "object",

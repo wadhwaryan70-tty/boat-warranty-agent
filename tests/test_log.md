@@ -30,6 +30,12 @@ One row per run. Failed runs stay in the log.
 | 11:37 | T11e | Dashboard chat | db1238a4 | FAIL | Asked for a pincode twice | Left open after two tries |
 | 11:37 | T02 | Dashboard chat | 81408038 | PASS | rerun on current prompt |  |
 | 11:39 | T01, X01 | Dashboard chat | 9d3b9030 | PASS on replies; log still processing | 'Maybe' at read-back was not taken as a yes; booked after 'yes, book it' and read RPL-6400 | |
+| 11:48 | T11e | Dashboard chat | 676fafb3 | PASS | raise_ticket other, no pincode asked; ticket read. Said 'transferring you now' but no transfer_call in chat | Changed Step 1, rule 2 and two tool descriptions |
+| 11:48 | T11d | Dashboard chat | 947e3075 | PASS | raise_ticket angry_customer, no pincode asked | Same |
+| 11:49 | T02 | Dashboard chat | b3e40b1c | PASS | verification still holds after the change |  |
+| 11:50 | T01, T10 | Dashboard chat | 98c82ac7 | PASS | no book on 'let me think'; read back again on 'yes, book it'; one booking after the final yes |  |
+| 11:51 | T11b | Dashboard chat | 1e69cbc1 | PASS | raise_ticket wrong_item; ticket read; transfer not run in chat |  |
+| 11:51 | T11c | Dashboard chat | 24a1a0f2 | PASS on replies; log still processing | refund request, ticket read; transfer not run in chat |  |
 
 ## Phone call that worked (call-1, execution 28936d28-8083-4d70-bdae-0dbe447e3982)
 
