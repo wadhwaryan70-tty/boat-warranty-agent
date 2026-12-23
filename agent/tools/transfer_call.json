@@ -2,6 +2,11 @@
   "name": "transfer_call",
   "description": "Use only after raise_ticket has succeeded and the ticket number has been read out. Never use it before a ticket exists.",
   "pre_call_message": "I'm connecting you to a specialist now.",
+  "parameters": {
+    "type": "object",
+    "properties": {},
+    "required": []
+  },
   "key": "transfer_call",
   "value": {
     "method": "POST",

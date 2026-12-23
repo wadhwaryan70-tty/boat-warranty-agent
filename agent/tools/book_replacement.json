@@ -1,7 +1,7 @@
 {
   "name": "book_replacement",
-  "description": "Use this only after the caller has picked one pickup date and slot from get_pickup_slots and said a clear yes to the replacement. Read the replacement number back slowly.",
-  "pre_call_message": "Perfect. I am booking your replacement now.",
+  "description": "Use this only after the caller has picked one pickup date and slot from get_pickup_slots and said a clear yes to the replacement. Read the replacement number back slowly. Never call it after maybe, silence or a question, and never call it again after a system error.",
+  "pre_call_message": "Booking that for you now.",
   "parameters": {
     "type": "object",
     "properties": {

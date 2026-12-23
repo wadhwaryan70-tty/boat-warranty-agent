@@ -8,3 +8,9 @@
 | 10:50 | Bookings are not saved: BOAT-482308 booked twice, both returned created true with the same number | docs/api-samples/book_probe_482308_*.json | The API will not stop a second booking in a later turn or call. Only the prompt does |
 | 10:50 | /orders and /warranty answer with only an order ID and the class key | docs/api-samples/order_482301.json, warranty_482301_no_sound.json | "Verify first" is held by the prompt alone |
 | 10:53 | CLAUDE.md and PROMPTS.md go into the public repo | Aryan: "Include them" | Anyone can read the working rules and prompts |
+| 11:25 | LLM: gpt-4.1-mini at 0.2. Other option: gpt-5.4-mini | Takes a low temperature; on Bolna's preferred list | gpt-5.4-mini is what Bolna's docs suggest; not compared |
+| 11:25 | STT: Deepgram nova-3. Other option: Sarvam saaras (now the fallback) | Takes our keywords (boAt, Airdopes, pincode) | Sarvam may hear Indian accents better; not yet measured |
+| 11:25 | TTS: ElevenLabs flash v2.5, voice Tara. Other option: Sarvam bulbul v3 Ritu (now the fallback) | Docs call flash the fastest; Indian voice in this account | Digit clarity not yet measured |
+| 11:25 | Prompt change: an API reply with a message is an answer, not a failure | REPLACEMENT_EXISTS and others arrive as 409 with an error field | About 45 more words in every turn |
+| 11:28 | First deploy refused: transfer_call had no parameters field. Added an empty one and it saved | Bolna requires it, though the tool takes no inputs | Nothing |
+| 11:28 | Version 1 deployed. No call or chat tested yet | Bolna documents no chat API; the dashboard chat needs Aryan's login | Behaviour is unproven until the first call |

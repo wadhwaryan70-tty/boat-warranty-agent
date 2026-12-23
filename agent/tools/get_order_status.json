@@ -1,6 +1,6 @@
 {
   "name": "get_order_status",
-  "description": "Use this when the caller asks where their order is, or when you need the product, delivery date or warranty end date of one order. Call it only after verify_customer, with an order_id from that result.",
+  "description": "Use this when the caller asks where their order is, or when you need the product, delivery date or warranty end date of one order. Call it only after verify_customer, with an order_id from that result. Never use an order ID that is not in this caller's verify_customer result.",
   "pre_call_message": "Let me check that order for you.",
   "parameters": {
     "type": "object",

@@ -23,7 +23,13 @@
             "provider": "openai",
             "model": "gpt-4.1-mini",
             "temperature": 0.2,
-            "max_tokens": 150
+            "max_tokens": 150,
+            "fallbacks": [
+              {
+                "provider": "azure",
+                "model": "azure/gpt-4.1-mini"
+              }
+            ]
           }
         },
         "transcriber": {
@@ -34,19 +40,36 @@
           "encoding": "linear16",
           "sampling_rate": 16000,
           "endpointing": 500,
-          "keywords": "boAt,Airdopes,Rockerz,Stone,Wave Call,pincode,warranty"
+          "keywords": "boAt,Airdopes,Rockerz,Stone,Wave Call,pincode,warranty",
+          "fallbacks": [
+            {
+              "provider": "sarvam",
+              "model": "saaras:v3"
+            }
+          ]
         },
         "synthesizer": {
-          "provider": "TO_BE_CHOSEN",
+          "provider": "elevenlabs",
           "stream": true,
-          "buffer_size": 250,
+          "buffer_size": 200,
           "audio_format": "wav",
           "provider_config": {
-            "voice": "TO_BE_CHOSEN",
-            "voice_id": "TO_BE_CHOSEN",
-            "model": "TO_BE_CHOSEN",
+            "voice": "Tara - Youthful and Caring",
+            "voice_id": "nF5xXwlriNhsorW8Fykg",
+            "model": "eleven_flash_v2_5",
             "language": "en"
-          }
+          },
+          "fallbacks": [
+            {
+              "provider": "sarvam",
+              "provider_config": {
+                "voice": "Ritu",
+                "voice_id": "ritu",
+                "model": "bulbul:v3",
+                "language": "en"
+              }
+            }
+          ]
         },
         "input": {
           "provider": "plivo",
