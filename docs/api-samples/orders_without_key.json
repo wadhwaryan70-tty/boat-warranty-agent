@@ -7,7 +7,7 @@
     }
   },
   "status": 401,
-  "ms": 248,
+  "ms": 210,
   "response": {
     "error": "UNAUTHORIZED",
     "message": "Missing or wrong API key. Send the header Authorization: Bearer <CLASS_KEY>."

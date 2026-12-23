@@ -8,7 +8,7 @@
     }
   },
   "status": 422,
-  "ms": 188,
+  "ms": 207,
   "response": {
     "error": "BAD_REQUEST",
     "message": "The field 'issue' is not one of: no_sound, not_charging, bluetooth_pairing, battery_drain, physical_damage, water_damage.",

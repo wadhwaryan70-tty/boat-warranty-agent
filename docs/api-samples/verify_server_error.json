@@ -8,7 +8,7 @@
     }
   },
   "status": 500,
-  "ms": 212,
+  "ms": 192,
   "response": {
     "error": "UPSTREAM_ERROR",
     "message": "The order system is not responding right now. Please try again in a minute."

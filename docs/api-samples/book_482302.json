@@ -10,7 +10,7 @@
     }
   },
   "status": 409,
-  "ms": 190,
+  "ms": 212,
   "response": {
     "error": "NOT_ELIGIBLE",
     "message": "I am sorry, the warranty on your Stone 352 ended on Sunday, 1 November 2026, so it is not covered.",

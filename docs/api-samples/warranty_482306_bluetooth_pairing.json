@@ -8,7 +8,7 @@
     }
   },
   "status": 200,
-  "ms": 198,
+  "ms": 192,
   "response": {
     "order_id": "BOAT-482306",
     "issue": "bluetooth_pairing",

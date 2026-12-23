@@ -10,7 +10,7 @@
     }
   },
   "status": 409,
-  "ms": 194,
+  "ms": 193,
   "response": {
     "error": "PICKUP_NOT_AVAILABLE",
     "message": "Sorry, we do not offer doorstep pickup at pincode 7 9 9 0 0 1 yet. I can raise a ticket so a specialist calls you about a courier drop-off."
