@@ -1,6 +1,6 @@
 {
   "name": "check_warranty",
-  "description": "Use this after the caller has said which order is faulty and what is wrong with it. It says whether a free replacement is possible. Map the caller's words to one issue value. Do not offer a replacement unless eligible is true. Do not call it before verified is true, or for a product that arrived damaged or a wrong item.",
+  "description": "Use this after the caller has said which order is faulty and what is wrong with it. It says whether a free replacement is possible. Map the caller's words to one issue value. Do not offer a replacement unless eligible is true. Do not call it before verified is true, or for a product that arrived damaged or a wrong item. Call it in the same turn the caller names the fault; do not first ask them to confirm it.",
   "pre_call_message": "Let me check your warranty.",
   "parameters": {
     "type": "object",
