@@ -36,7 +36,7 @@ python3 scripts/get_calls.py
 ```
 
 ## Results
-30 of 35 test cases pass (86%), short of the 90% gate. 12 of 13 case-study tests pass. Most rows ran as text chat on an earlier version (v2); only some were rerun after the later prompt changes. One phone call has completed.
+30 of 35 test cases pass (86%), short of the 90% gate. 12 of 13 case-study tests pass. Most rows ran as text chat on an earlier version (v2); only some were rerun after the later prompt changes. Three real calls have completed: one phone, two through the call link.
 
 ## Known limits
 - The phone transfer has never run.

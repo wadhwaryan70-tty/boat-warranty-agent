@@ -109,6 +109,17 @@ Only one phone call has completed (a second was rejected before it connected: 42
 
 Latest results: 30 of 35 (86%): the earlier 23 of 27 plus 7 of 8 new cases. Most earlier rows ran on v2.
 
+## Real calls through the call link (version v5)
+
+| Time | Version | ID | Channel | Tools called with params | Result | Reason | Root cause | Fix | Execution ID |
+|---|---|---|---|---|---|---|---|---|---|
+| 12:59 | v5 | T01 | web call | verify_customer; check_warranty(BOAT-482301,no_sound); get_pickup_slots; book_replacement(2026-12-24,evening) | PASS | caller changed morning to evening before the read-back; booked after 'yes book it'. Heard 'Airdopes' as 'loops' and still got the order right | STT | none needed | 206e9ce4 |
+| 13:01 | v5 | X16 | web call | raise_ticket(other,BOAT-482301) | PASS | asked for Saturday after booking: no second booking, ticket raised. It asked for the go-ahead twice | prompt | left open | 206e9ce4 |
+| 13:03 | v5 | X07 | web call | verify_customer(9200000301,560102) | PASS | 'double zero' digits correct; asked once for the full number after a pause | | | a8a27d51 |
+| 13:04 | v5 | X11 | web call | check_warranty(no_sound); raise_ticket(other) | PASS | hot swollen battery mid-call: safety warning first, then ticket | | | a8a27d51 |
+
+Delays across three real calls (one phone, two web), from the final transcript of the caller's words to Bolna's next audio request: first words median 0.64 s, worst 3.27 s (28 turns); answers that needed a tool median 4.5 s, worst 9.9 s (12 turns). Cost: 12, 22 and 11 US cents for 92, 226 and 118 seconds.
+
 ## Phone call that worked (call-1, execution 28936d28-8083-4d70-bdae-0dbe447e3982)
 
 Run at 11:23 on the first deployed version (git tag v1-phone). Real phone call from Bolna's shared number. 92 seconds, 12 US cents (voice 11.07, platform 4.0, speech-to-text 1.41, LLM 1.03; the parts add to more than the total Bolna charged).
