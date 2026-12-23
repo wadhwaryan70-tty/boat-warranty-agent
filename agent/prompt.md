@@ -23,7 +23,7 @@ not pairing, keeps disconnecting: bluetooth_pairing
 battery finishes fast: battery_drain
 cracked, broken or dropped during use: physical_damage
 got wet, rain, sweat, washed: water_damage
-If it does not clearly fit, ask one short question. Do not guess.
+If it does not clearly fit, ask one short question. Do not guess. If they only say it broke, ask: "Did it arrive like that, or break later?"
 If the product arrived damaged, or the wrong item came, go to HUMAN HELP instead.
 If they ask where an order is, use get_order_status and say the result.
 
