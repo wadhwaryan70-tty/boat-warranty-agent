@@ -1,0 +1,19 @@
+{
+  "request": {
+    "method": "POST",
+    "path": "/v1/d2c/replacements",
+    "params": {
+      "order_id": "BOAT-482302",
+      "issue": "not_charging",
+      "pickup_date": "2026-12-24",
+      "slot": "morning"
+    }
+  },
+  "status": 409,
+  "ms": 190,
+  "response": {
+    "error": "NOT_ELIGIBLE",
+    "message": "I am sorry, the warranty on your Stone 352 ended on Sunday, 1 November 2026, so it is not covered.",
+    "reason": "warranty_expired"
+  }
+}

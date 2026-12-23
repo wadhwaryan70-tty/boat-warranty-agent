@@ -1,0 +1,17 @@
+{
+  "request": {
+    "method": "GET",
+    "path": "/v1/d2c/customers",
+    "params": {
+      "phone": "9200000404",
+      "pincode": "560102"
+    }
+  },
+  "status": 404,
+  "ms": 186,
+  "response": {
+    "error": "CUSTOMER_NOT_FOUND",
+    "message": "I could not find any order with this phone number.",
+    "found": false
+  }
+}

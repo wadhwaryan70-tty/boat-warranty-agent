@@ -1,0 +1,15 @@
+{
+  "request": {
+    "method": "GET",
+    "path": "/v1/d2c/orders",
+    "params": {
+      "order_id": "BOAT-999999"
+    }
+  },
+  "status": 404,
+  "ms": 194,
+  "response": {
+    "error": "ORDER_NOT_FOUND",
+    "message": "I could not find order B O A T 9 9 9 9 9 9."
+  }
+}

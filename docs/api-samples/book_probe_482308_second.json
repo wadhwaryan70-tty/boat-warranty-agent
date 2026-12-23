@@ -1,0 +1,24 @@
+{
+  "request": {
+    "method": "POST",
+    "path": "/v1/d2c/replacements",
+    "params": {
+      "order_id": "BOAT-482308",
+      "issue": "no_sound",
+      "pickup_date": "2026-12-24",
+      "slot": "morning"
+    }
+  },
+  "status": 200,
+  "ms": 189,
+  "response": {
+    "created": true,
+    "replacement_id": "RPL-9104",
+    "order_id": "BOAT-482308",
+    "issue": "no_sound",
+    "pickup_date": "2026-12-24",
+    "slot": "morning",
+    "pickup_window": "10 AM to 1 PM",
+    "message": "Done. Your replacement number is R P L 9 1 0 4. Our courier will pick up the Airdopes 141 on Thursday, 24 December, from 10 AM to 1 PM. The new unit ships within 48 hours after pickup."
+  }
+}

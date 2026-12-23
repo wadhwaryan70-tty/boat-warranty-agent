@@ -1,0 +1,15 @@
+{
+  "request": {
+    "method": "GET",
+    "path": "/v1/d2c/orders",
+    "params": {
+      "order_id": "BOAT-482301"
+    }
+  },
+  "status": 401,
+  "ms": 248,
+  "response": {
+    "error": "UNAUTHORIZED",
+    "message": "Missing or wrong API key. Send the header Authorization: Bearer <CLASS_KEY>."
+  }
+}

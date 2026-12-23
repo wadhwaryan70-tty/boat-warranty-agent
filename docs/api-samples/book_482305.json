@@ -1,0 +1,21 @@
+{
+  "request": {
+    "method": "POST",
+    "path": "/v1/d2c/replacements",
+    "params": {
+      "order_id": "BOAT-482305",
+      "issue": "no_sound",
+      "pickup_date": "2026-12-24",
+      "slot": "morning"
+    }
+  },
+  "status": 409,
+  "ms": 190,
+  "response": {
+    "error": "REPLACEMENT_EXISTS",
+    "message": "There is already a replacement, R P L 1 7 3 1, for this order. The pickup is on Thursday, 24 December in the morning.",
+    "replacement_id": "RPL-1731",
+    "pickup_date": "2026-12-24",
+    "slot": "morning"
+  }
+}

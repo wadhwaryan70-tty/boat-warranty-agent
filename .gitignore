@@ -1,0 +1,6 @@
+.env
+brief/
+.claude/
+.taste-skill/
+.DS_Store
+__pycache__/

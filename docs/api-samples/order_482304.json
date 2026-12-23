@@ -1,0 +1,23 @@
+{
+  "request": {
+    "method": "GET",
+    "path": "/v1/d2c/orders",
+    "params": {
+      "order_id": "BOAT-482304"
+    }
+  },
+  "status": 200,
+  "ms": 190,
+  "response": {
+    "order_id": "BOAT-482304",
+    "product": "smartwatch",
+    "model": "Wave Call 2",
+    "price_inr": 1999,
+    "status": "in_transit",
+    "delivered_on": null,
+    "warranty_till": null,
+    "expected_delivery": "2026-12-26",
+    "cancelled_on": null,
+    "message": "Your Wave Call 2 smartwatch, order B O A T 4 8 2 3 0 4, is on the way and should reach you by Saturday, 26 December. It cost 1,999 rupees."
+  }
+}

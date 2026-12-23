@@ -1,0 +1,18 @@
+{
+  "request": {
+    "method": "POST",
+    "path": "/v1/d2c/tickets",
+    "params": {
+      "phone": "9200000302",
+      "reason": "shipping_delay",
+      "summary": "API check from setup. Not a real caller."
+    }
+  },
+  "status": 422,
+  "ms": 198,
+  "response": {
+    "error": "BAD_REQUEST",
+    "message": "The field 'reason' is not one of: damaged_on_arrival, wrong_item, refund_request, angry_customer, other.",
+    "field": "reason"
+  }
+}

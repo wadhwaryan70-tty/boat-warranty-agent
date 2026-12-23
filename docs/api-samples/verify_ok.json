@@ -1,0 +1,43 @@
+{
+  "request": {
+    "method": "GET",
+    "path": "/v1/d2c/customers",
+    "params": {
+      "phone": "9200000301",
+      "pincode": "560102"
+    }
+  },
+  "status": 200,
+  "ms": 298,
+  "response": {
+    "verified": true,
+    "phone": "9200000301",
+    "name": "Aditi Menon",
+    "pincode": "560102",
+    "orders": [
+      {
+        "order_id": "BOAT-482301",
+        "product": "wireless earbuds",
+        "model": "Airdopes 141",
+        "price_inr": 1299,
+        "status": "delivered",
+        "delivered_on": "2026-06-10",
+        "warranty_till": "2027-06-09",
+        "expected_delivery": null,
+        "cancelled_on": null
+      },
+      {
+        "order_id": "BOAT-482302",
+        "product": "Bluetooth speaker",
+        "model": "Stone 352",
+        "price_inr": 1799,
+        "status": "delivered",
+        "delivered_on": "2025-11-02",
+        "warranty_till": "2026-11-01",
+        "expected_delivery": null,
+        "cancelled_on": null
+      }
+    ],
+    "message": "Thank you, Aditi. I can see 2 orders: the Airdopes 141 wireless earbuds, which was delivered on Wednesday, 10 June 2026 and the Stone 352 Bluetooth speaker, which was delivered on Sunday, 2 November 2025. Which one are you calling about?"
+  }
+}

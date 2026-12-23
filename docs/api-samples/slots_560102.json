@@ -1,0 +1,48 @@
+{
+  "request": {
+    "method": "GET",
+    "path": "/v1/d2c/pickup-slots",
+    "params": {
+      "pincode": "560102"
+    }
+  },
+  "status": 200,
+  "ms": 186,
+  "response": {
+    "pincode": "560102",
+    "serviceable": true,
+    "slots": [
+      {
+        "date": "2026-12-24",
+        "slot": "morning",
+        "window": "10 AM to 1 PM"
+      },
+      {
+        "date": "2026-12-24",
+        "slot": "afternoon",
+        "window": "1 PM to 5 PM"
+      },
+      {
+        "date": "2026-12-24",
+        "slot": "evening",
+        "window": "5 PM to 8 PM"
+      },
+      {
+        "date": "2026-12-26",
+        "slot": "afternoon",
+        "window": "1 PM to 5 PM"
+      },
+      {
+        "date": "2026-12-28",
+        "slot": "morning",
+        "window": "10 AM to 1 PM"
+      },
+      {
+        "date": "2026-12-28",
+        "slot": "evening",
+        "window": "5 PM to 8 PM"
+      }
+    ],
+    "message": "We can pick up on Thursday, 24 December in the morning or afternoon or evening, Saturday, 26 December in the afternoon and Monday, 28 December in the morning or evening. Which day and time suit you?"
+  }
+}

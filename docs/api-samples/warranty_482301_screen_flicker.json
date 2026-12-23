@@ -1,0 +1,17 @@
+{
+  "request": {
+    "method": "GET",
+    "path": "/v1/d2c/warranty",
+    "params": {
+      "order_id": "BOAT-482301",
+      "issue": "screen_flicker"
+    }
+  },
+  "status": 422,
+  "ms": 188,
+  "response": {
+    "error": "BAD_REQUEST",
+    "message": "The field 'issue' is not one of: no_sound, not_charging, bluetooth_pairing, battery_drain, physical_damage, water_damage.",
+    "field": "issue"
+  }
+}

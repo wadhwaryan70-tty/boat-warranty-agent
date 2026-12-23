@@ -1,0 +1,32 @@
+{
+  "request": {
+    "method": "GET",
+    "path": "/v1/d2c/customers",
+    "params": {
+      "phone": "9200000450",
+      "pincode": "560001"
+    }
+  },
+  "status": 200,
+  "ms": 4690,
+  "response": {
+    "verified": true,
+    "phone": "9200000450",
+    "name": "Demo Test",
+    "pincode": "560001",
+    "orders": [
+      {
+        "order_id": "BOAT-482308",
+        "product": "wireless earbuds",
+        "model": "Airdopes 141",
+        "price_inr": 1299,
+        "status": "delivered",
+        "delivered_on": "2026-07-01",
+        "warranty_till": "2027-06-30",
+        "expected_delivery": null,
+        "cancelled_on": null
+      }
+    ],
+    "message": "Thank you, Demo. I can see your order for the Airdopes 141 wireless earbuds, which was delivered on Wednesday, 1 July 2026."
+  }
+}

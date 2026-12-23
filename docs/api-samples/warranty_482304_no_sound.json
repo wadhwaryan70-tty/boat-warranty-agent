@@ -1,0 +1,20 @@
+{
+  "request": {
+    "method": "GET",
+    "path": "/v1/d2c/warranty",
+    "params": {
+      "order_id": "BOAT-482304",
+      "issue": "no_sound"
+    }
+  },
+  "status": 200,
+  "ms": 189,
+  "response": {
+    "order_id": "BOAT-482304",
+    "issue": "no_sound",
+    "eligible": false,
+    "reason": "not_delivered",
+    "warranty_till": null,
+    "message": "This order is on the way and should reach you by Saturday, 26 December, so a replacement is not possible yet."
+  }
+}

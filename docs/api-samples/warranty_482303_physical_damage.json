@@ -1,0 +1,20 @@
+{
+  "request": {
+    "method": "GET",
+    "path": "/v1/d2c/warranty",
+    "params": {
+      "order_id": "BOAT-482303",
+      "issue": "physical_damage"
+    }
+  },
+  "status": 200,
+  "ms": 196,
+  "response": {
+    "order_id": "BOAT-482303",
+    "issue": "physical_damage",
+    "eligible": false,
+    "reason": "not_covered",
+    "warranty_till": "2027-09-14",
+    "message": "I am sorry, physical damage is not covered by the warranty. I can raise a ticket so a specialist calls you about repair options."
+  }
+}

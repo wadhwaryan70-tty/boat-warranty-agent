@@ -1,0 +1,17 @@
+{
+  "request": {
+    "method": "GET",
+    "path": "/v1/d2c/pickup-slots",
+    "params": {
+      "pincode": "799001"
+    }
+  },
+  "status": 200,
+  "ms": 193,
+  "response": {
+    "pincode": "799001",
+    "serviceable": false,
+    "slots": [],
+    "message": "Sorry, we do not offer doorstep pickup at pincode 7 9 9 0 0 1 yet. You can courier the product to our service centre, or I can raise a ticket so a specialist calls you."
+  }
+}

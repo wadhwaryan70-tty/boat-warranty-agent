@@ -1,0 +1,17 @@
+{
+  "request": {
+    "method": "GET",
+    "path": "/v1/d2c/customers",
+    "params": {
+      "phone": "9200000301",
+      "pincode": "110001"
+    }
+  },
+  "status": 200,
+  "ms": 194,
+  "response": {
+    "verified": false,
+    "phone": "9200000301",
+    "message": "The details do not match our record. Please say the delivery pincode again."
+  }
+}

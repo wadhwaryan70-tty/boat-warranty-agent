@@ -1,0 +1,18 @@
+{
+  "request": {
+    "method": "POST",
+    "path": "/v1/d2c/replacements",
+    "params": {
+      "order_id": "BOAT-482306",
+      "issue": "bluetooth_pairing",
+      "pickup_date": "2026-12-24",
+      "slot": "morning"
+    }
+  },
+  "status": 409,
+  "ms": 194,
+  "response": {
+    "error": "PICKUP_NOT_AVAILABLE",
+    "message": "Sorry, we do not offer doorstep pickup at pincode 7 9 9 0 0 1 yet. I can raise a ticket so a specialist calls you about a courier drop-off."
+  }
+}

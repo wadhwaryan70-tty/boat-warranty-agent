@@ -1,0 +1,23 @@
+{
+  "request": {
+    "method": "POST",
+    "path": "/v1/d2c/tickets",
+    "params": {
+      "phone": "9200000302",
+      "reason": "other",
+      "summary": "API check from setup. Not a real caller."
+    }
+  },
+  "status": 200,
+  "ms": 182,
+  "response": {
+    "created": true,
+    "ticket_id": "TKT-2311",
+    "phone": "9200000302",
+    "order_id": null,
+    "reason": "other",
+    "priority": "P2",
+    "callback": "within 4 hours",
+    "message": "I have raised ticket T K T 2 3 1 1. A specialist will call you within 4 hours."
+  }
+}
