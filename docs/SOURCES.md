@@ -10,7 +10,7 @@
 ## Measured by us
 | Number | Source | Used on |
 |---|---|---|
-| 92-second call, 12 US cents (7.8 cents a minute) | call 28936d28, tests/test_log.md | Slides 7, 8 |
+| 3 calls, 436 s, 45 US cents (6.2 cents a minute, 15 a call) | calls 28936d28, 206e9ce4, a8a27d51 | Slides 7, 8 |
 | Response times and test results | tests/test_log.md | Slides 6, 7 |
 
 ## Assertions and estimates (no source; shown on slides as estimates)
