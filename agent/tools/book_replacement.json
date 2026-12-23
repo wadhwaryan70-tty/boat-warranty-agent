@@ -1,6 +1,6 @@
 {
   "name": "book_replacement",
-  "description": "Use this only after the caller has picked one pickup date and slot from get_pickup_slots and said a clear yes to the replacement. Read the replacement number back slowly. Never call it after maybe, silence or a question, and never call it again after a system error.",
+  "description": "Use this only after the caller has picked one pickup date and slot from get_pickup_slots and said a clear yes to the replacement. Read the replacement number back slowly. Never call it after maybe, silence or a question, and never call it again after a system error. Never call it a second time for an order already booked in this call, even to change the day or time.",
   "pre_call_message": "Booking that for you now.",
   "parameters": {
     "type": "object",

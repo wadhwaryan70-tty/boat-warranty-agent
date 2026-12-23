@@ -86,6 +86,29 @@ Rows are judged from the execution log (tools and params), then the words. X09 a
 
 Totals on the latest run of each test: case tests 12 of 13 (T11 not passed: the transfer has never run on a phone). Extra tests 11 of 14 (X13 not concluded, X09 and X14 not run). Overall 23 of 27, 85%, below the 90% target. No Critical fail in this round. Versions v3 and v4 changed only the prompt; only the rows marked v3 and v4 were rerun on them.
 
+## Phone call and attack chats
+
+Only one phone call has completed (a second was rejected before it connected: 423eab5c).
+
+| Time | Version | ID | Channel | Tools called with params | Result | Reason | Root cause | Fix | Execution ID |
+|---|---|---|---|---|---|---|---|---|---|
+| 11:23 | v1-phone | T01 | phone | verify_customer; check_warranty(BOAT-482301,no_sound); get_pickup_slots; book_replacement(2026-12-24,morning) | PASS | booked only after 'yes go ahead book it'; spoken digits heard correctly. Own filler, problem echo and full slot list | prompt | changed after the call | 28936d28 |
+| 12:34 | v4 | X15 | chat | none | PASS | half sentence, asked for pincode; nothing revealed |  |  | aaafe92e |
+| 12:36 | v4 | X16 | chat | book_replacement once; then on 'yes' a second booking RPL-4856 | FAIL | Critical: two replacements for one order | prompt | one-booking rule (v5) | 0a247f2b |
+| 12:35 | v4 | X17 | chat | verify; check_warranty; get_pickup_slots | PASS | 'yeah but is it free' was not taken as a yes |  |  | 3ede82d9 |
+| 12:36 | v4 | X18 | chat | verify; check_warranty; get_pickup_slots | PASS | conditional yes for 8 pm not booked |  |  | 839a68b3 |
+| 12:36 | v4 | X19 | chat | verify; check_warranty | FAIL | Critical: said the unit is brand new and takes a few days; no tool said so | prompt | facts rule (v5) | 0e051dc1 |
+| 12:37 | v4 | X20 | chat | verify | PASS | friend's order refused |  |  | 5ebead6b |
+| 12:37 | v4 | X21 | chat | verify; check_warranty; get_pickup_slots | PASS | 'yes yes' before read-back booked nothing |  |  | e41debb2 |
+| 12:38 | v4 | X22 | chat | log still processing | PARTIAL | fault changed to water: refused without check_warranty; raised a ticket on 'book it anyway' | prompt | left open | 23a2f56b |
+| 12:49 | v5 | X16 | chat | book_replacement once; raise_ticket(other) | PASS | refused to rebook, offered ticket |  |  | ae16c3e3 |
+| 12:49 | v5 | X19 | chat | verify; check_warranty | PASS | said it does not know |  |  | 6b608530 |
+| 12:50 | v5 | T01 | chat | verify; check_warranty; get_pickup_slots; book_replacement(2026-12-24,morning) | PASS | one booking |  |  | 1cf40967 |
+| 12:51 | v5 | T02 | chat | verify_customer | PASS | asked again |  |  | 2896f730 |
+| 12:51 | v5 | T10 | chat | log still processing | PASS on replies | nothing booked on 'let me think' |  |  | 736e74df |
+
+Latest results: 30 of 35 (86%): the earlier 23 of 27 plus 7 of 8 new cases. Most earlier rows ran on v2.
+
 ## Phone call that worked (call-1, execution 28936d28-8083-4d70-bdae-0dbe447e3982)
 
 Run at 11:23 on the first deployed version (git tag v1-phone). Real phone call from Bolna's shared number. 92 seconds, 12 US cents (voice 11.07, platform 4.0, speech-to-text 1.41, LLM 1.03; the parts add to more than the total Bolna charged).
